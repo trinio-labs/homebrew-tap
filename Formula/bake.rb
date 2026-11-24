@@ -1,25 +1,25 @@
 class Bake < Formula
   desc "Task runner built to be tastier than `make`"
   homepage "https://github.com/trinio-labs/bake"
-  version "2.3.0"
+  version "2.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/trinio-labs/bake/releases/download/v2.3.0/bake-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "9157a88b306b70a77a6a4e2152ff05946bc8e3292047415687bd44ca258a8a06"
+      url "https://github.com/trinio-labs/bake/releases/download/v2.4.0/bake-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "fa5619a90896130d1eb072cb433310de65c39fa1374bcf638292f903d60d39da"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/trinio-labs/bake/releases/download/v2.3.0/bake-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "5882252f6014b4875433d1b938f0f2118a6b839a91d72549731019d85947779f"
+      url "https://github.com/trinio-labs/bake/releases/download/v2.4.0/bake-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "5faf6734aecab44175f8832a6f1e0fd838bf243f61898d321bca4d7c23d015f6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/trinio-labs/bake/releases/download/v2.3.0/bake-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "439932e0c5a70f588f71d3363611fad9911aeda9c5c3bbaa6bf10b19321dfec3"
+      url "https://github.com/trinio-labs/bake/releases/download/v2.4.0/bake-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0348fbc2a532a5871757d1a1bdea02e059dd69548ff90e3591a5e4b47e13fcb5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/trinio-labs/bake/releases/download/v2.3.0/bake-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3b02724006988bdb271f5e0df9580c63ebaf85f823c839890ccb2efef5180483"
+      url "https://github.com/trinio-labs/bake/releases/download/v2.4.0/bake-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7636ad12f017bfd5569b317cfa9506ae99b39294fbdea3e66ba3468fb3c9d92a"
     end
   end
   license "Apache-2.0"
